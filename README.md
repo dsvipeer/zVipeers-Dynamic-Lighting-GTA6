@@ -17,7 +17,7 @@ One file, nothing else to install. It replaces no game files.
 ## What it does
 
 - **All vehicle lights:** 14 kinds, from headlights and brake lights to taxi signs, cabin lights and neon
-- **Seven settings for them:** brightness by day, brightness by night, reach, flare size, flare strength, lamp glow and beam width
+- **Settings for each:** brightness by day, brightness by night, reach, flare size, flare strength and lamp glow, plus beam width for headlights and extra lamps
 - **Ready-made strengths:** Vanilla, Strong, Very strong, Extreme
 - **Everything at once:** change all lights together, or only front, rear, signals or police
 - **Emergency patterns:** flash style, colours, rhythm and speed for police, ambulance and fire vehicles

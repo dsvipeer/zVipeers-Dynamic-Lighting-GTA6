@@ -15,7 +15,7 @@ Abra o menu, mova um controle e veja a mudança na hora nos carros à sua volta.
 ## O que faz
 
 - 14 tipos de luz: faróis, lanternas, freio, setas, placa, táxi, interior, neon, polícia e outras
-- Brilho de dia e de noite, alcance, tamanho e força do reflexo, brilho da lâmpada e largura do facho
+- Brilho de dia e de noite, alcance, tamanho e força do reflexo, brilho da lâmpada; largura do facho nos faróis e nas luzes extras
 - Forças prontas: Vanilla, Strong, Very strong, Extreme
 - Mudar todas as luzes juntas, ou só frente, traseira, sinais ou polícia
 - Padrões de emergência: estilo, cores, ritmo e velocidade, até lâmpada por lâmpada
